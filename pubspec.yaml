@@ -1,0 +1,67 @@
+name: thriftly
+description: A thrift store e-commerce app built with Flutter and Firebase.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+
+  # --- Added Packages ---
+  google_fonts: ^6.1.0
+  provider: ^6.0.5
+  smooth_page_indicator: ^1.2.0
+  cloudinary_sdk: ^5.0.0
+  image_picker: ^0.8.7+5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/thriftlogo.png
+    - assets/baglogo.png
+    - assets/intro1.png
+    - assets/intro2.png
+    - assets/intro3.png
+    - assets/intro4.png
+    - assets/intro5.png
+    - assets/google.png
+    - assets/facebook-logo.png
+    - assets/apple.jpg
+    - assets/chair.jpeg
+    - assets/iphone11.jpeg
+    - assets/hplaptop.jpg
+    - assets/modrentable.jpeg
+    - assets/mountainbike.jpeg
+    - assets/washingmachine.jpeg
+    - assets/categories/car.jpg
+    - assets/categories/clothes.webp
+    - assets/categories/electronics.jpeg
+    - assets/categories/furniture.jpeg
+    - assets/categories/mobiles.jpeg
+    - assets/categories/property.jpeg
+    - assets/categories/carhonda.jpg
+    - assets/categories/car2.jpeg
+    - assets/categories/car3.jpeg
+    - assets/categories/car4.jpeg
+    - assets/categories/iphone17.jpeg
+    - assets/categories/mobile2.jpeg
+    - assets/categories/mobile3.jpeg
+    - assets/categories/mobile4.jpeg
